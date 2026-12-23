@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Contact Lens Calculator Preview",
+  "short_name": "CL Preview",
+  "description": "Educational optometry calculators",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#660099",
+  "icons": [
+    {
+      "src": "contact-lenses-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "contact-lenses-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "contact-lenses-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
